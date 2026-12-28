@@ -1,0 +1,50 @@
+{
+ "series": "Yahoo GC=F daily 2017-01-01..2026-12-28 (free proxy for the Exness gold series)",
+ "split": {
+  "train": "2017-01-01..2023-12-31",
+  "test": "2024-01-01..2026-12-28"
+ },
+ "cost": "Exness XAU 2.5 bps round trip, engine code path",
+ "results": {
+  "TURTLE55-v1": {
+   "full": {
+    "trades": 49,
+    "totalR": 23.45,
+    "avgR": 0.479,
+    "maxDD": 5.29
+   },
+   "inSample": {
+    "trades": 31,
+    "totalR": 11.59,
+    "avgR": 0.374,
+    "maxDD": 5.29
+   },
+   "outOfSample": {
+    "trades": 18,
+    "totalR": 11.86,
+    "avgR": 0.659,
+    "maxDD": 2.01
+   }
+  },
+  "DONCHIAN20x10-VOLREGIME-v1": {
+   "full": {
+    "trades": 34,
+    "totalR": 25.48,
+    "avgR": 0.75,
+    "maxDD": 4.03
+   },
+   "inSample": {
+    "trades": 19,
+    "totalR": 10.61,
+    "avgR": 0.559,
+    "maxDD": 4.03
+   },
+   "outOfSample": {
+    "trades": 15,
+    "totalR": 14.87,
+    "avgR": 0.992,
+    "maxDD": 1.01
+   }
+  }
+ }
+}

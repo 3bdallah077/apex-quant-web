@@ -1,0 +1,198 @@
+{
+ "US500": {
+  "class": "مؤشرات",
+  "bps": 2,
+  "turtle": "unstable between halves",
+  "donchian_vol": "unstable between halves",
+  "turtle_net": 0.15,
+  "donchian_net": 0.153
+ },
+ "NAS100": {
+  "class": "مؤشرات",
+  "bps": 2,
+  "turtle": "near",
+  "donchian_vol": "unstable between halves",
+  "turtle_net": 0.377,
+  "donchian_net": 0.378
+ },
+ "DAX": {
+  "class": "مؤشرات",
+  "bps": 3,
+  "turtle": "no edge before cost",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": -0.089,
+  "donchian_net": -0.423
+ },
+ "FTSE": {
+  "class": "مؤشرات",
+  "bps": 3,
+  "turtle": "unstable between halves",
+  "donchian_vol": "near",
+  "turtle_net": 0.092,
+  "donchian_net": 0.108
+ },
+ "Nikkei": {
+  "class": "مؤشرات",
+  "bps": 4,
+  "turtle": "no edge before cost",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": -0.103,
+  "donchian_net": -0.023
+ },
+ "XAU": {
+  "class": "معادن",
+  "bps": 2,
+  "turtle": "pass",
+  "donchian_vol": "pass",
+  "turtle_net": 0.6,
+  "donchian_net": 0.993
+ },
+ "XAG": {
+  "class": "معادن",
+  "bps": 4,
+  "turtle": "unstable between halves",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": 0.122,
+  "donchian_net": -0.171
+ },
+ "Copper": {
+  "class": "معادن",
+  "bps": 3,
+  "turtle": "unstable between halves",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": 0.214,
+  "donchian_net": -0.081
+ },
+ "WTI": {
+  "class": "طاقة",
+  "bps": 4,
+  "turtle": "no edge before cost",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": -0.403,
+  "donchian_net": -0.071
+ },
+ "Brent": {
+  "class": "طاقة",
+  "bps": 4,
+  "turtle": "no edge before cost",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": -0.303,
+  "donchian_net": -0.015
+ },
+ "NatGas": {
+  "class": "طاقة",
+  "bps": 8,
+  "turtle": "no edge before cost",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": -0.306,
+  "donchian_net": -0.334
+ },
+ "EURUSD": {
+  "class": "عملات",
+  "bps": 2,
+  "turtle": "no edge before cost",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": -0.092,
+  "donchian_net": -1.027
+ },
+ "GBPUSD": {
+  "class": "عملات",
+  "bps": 3,
+  "turtle": "no edge before cost",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": -0.28,
+  "donchian_net": -0.614
+ },
+ "USDJPY": {
+  "class": "عملات",
+  "bps": 3,
+  "turtle": "unstable between halves",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": 0.302,
+  "donchian_net": -0.028
+ },
+ "AUDUSD": {
+  "class": "عملات",
+  "bps": 3,
+  "turtle": "no edge before cost",
+  "donchian_vol": "near",
+  "turtle_net": -0.632,
+  "donchian_net": 0.465
+ },
+ "USDCAD": {
+  "class": "عملات",
+  "bps": 3,
+  "turtle": "no edge before cost",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": -0.508,
+  "donchian_net": -1.11
+ },
+ "USDCHF": {
+  "class": "عملات",
+  "bps": 3,
+  "turtle": "no edge before cost",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": -0.316,
+  "donchian_net": -0.173
+ },
+ "BTC": {
+  "class": "كريبتو",
+  "bps": 52,
+  "turtle": "pass",
+  "donchian_vol": "pass",
+  "turtle_net": 0.341,
+  "donchian_net": 0.544
+ },
+ "ETH": {
+  "class": "كريبتو",
+  "bps": 52,
+  "turtle": "near",
+  "donchian_vol": "near",
+  "turtle_net": 0.28,
+  "donchian_net": 0.64
+ },
+ "SOL": {
+  "class": "كريبتو",
+  "bps": 52,
+  "turtle": "near",
+  "donchian_vol": "unstable between halves",
+  "turtle_net": 0.22,
+  "donchian_net": 0.166
+ },
+ "XRP": {
+  "class": "كريبتو",
+  "bps": 52,
+  "turtle": "unstable between halves",
+  "donchian_vol": "no edge before cost",
+  "turtle_net": 0.16,
+  "donchian_net": -0.206
+ },
+ "ADA": {
+  "class": "كريبتو",
+  "bps": 52,
+  "turtle": "near",
+  "donchian_vol": "unstable between halves",
+  "turtle_net": 0.094,
+  "donchian_net": 0.076
+ },
+ "BNB": {
+  "class": "كريبتو",
+  "bps": 52,
+  "turtle": "unstable between halves",
+  "donchian_vol": "cost eats the edge",
+  "turtle_net": 0.113,
+  "donchian_net": -0.048
+ },
+ "_meta": {
+  "scanned": "2026-12-28",
+  "markets": 23,
+  "period": "5y daily",
+  "split": "70/30",
+  "pass_rule": "n>=15, net>=0.15R, IS>0, OOS>0, t>=1.5, survives 3x cost",
+  "added": [
+   "SOL/TURTLE55-v1",
+   "BNB/DONCHIAN20x10-v1"
+  ],
+  "note": "NAS100 shows an edge but there is no tradable venue with a book in the current stack, so it cannot pass the execution gate."
+ }
+}

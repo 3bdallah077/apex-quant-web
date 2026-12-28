@@ -1,0 +1,50 @@
+{
+ "series": "Exness XAUUSD daily, 3000 bars, 2017-03-19..2026-12-28",
+ "split": {
+  "train": "2017-01-01..2023-12-31",
+  "test": "2024-01-01..2026-12-28"
+ },
+ "cost": "Exness XAU 2.5 bps round trip, engine code path",
+ "results": {
+  "TURTLE55-v1": {
+   "full": {
+    "trades": 61,
+    "totalR": 35.27,
+    "avgR": 0.578,
+    "maxDD": 2.82
+   },
+   "inSample": {
+    "trades": 38,
+    "totalR": 18.26,
+    "avgR": 0.48,
+    "maxDD": 2.82
+   },
+   "outOfSample": {
+    "trades": 23,
+    "totalR": 17.01,
+    "avgR": 0.74,
+    "maxDD": 2.02
+   }
+  },
+  "DONCHIAN20x10-VOLREGIME-v1": {
+   "full": {
+    "trades": 48,
+    "totalR": 26.44,
+    "avgR": 0.551,
+    "maxDD": 3.04
+   },
+   "inSample": {
+    "trades": 30,
+    "totalR": 11.62,
+    "avgR": 0.387,
+    "maxDD": 3.04
+   },
+   "outOfSample": {
+    "trades": 18,
+    "totalR": 14.82,
+    "avgR": 0.823,
+    "maxDD": 3.02
+   }
+  }
+ }
+}

@@ -1,0 +1,2 @@
+# Financial conventions
+Decimal.js 64 significant digits, lossless numerical REST/WS tokens, timestamps as safe integers. Spread ask−bid; midpoint (ask+bid)/2; divide spread by midpoint ×100 for percent and ×10,000 for bps. Reject crossed. Decimal execution and costs; Number for display/statistics. Reference tests compare decimal strings exactly, RSI to two decimals on a published-style Wilder sequence; no general accuracy guarantee. Corrections, corporate/venue changes and broker-specific terms require separate review. No live recommendation authorization.

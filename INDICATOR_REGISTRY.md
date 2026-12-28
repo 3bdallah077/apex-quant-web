@@ -1,0 +1,4 @@
+# Exploratory registry
+analysis.ts: trailing contiguous confirmed window (min 50); SMA20, SMA-seeded EMA20/50 α=2/(n+1), MACD12/26/9, Wilder RSI and ATR14 (α=1/14, flat RSI 50), normalized ATR%, BB20 ±2 population SD, z, stochastic20, ROC10, rolling high/low and log-return volatility, OBV where venue volume exists. Trend = ordered close/fast/slow; regime additionally requires EMA separation > ATR. Not a forecast.
+
+context.ts: min 90, at most last 120, WMA20 linear, HMA20 using 4-bar final average, DEMA/TEMA20, ADX and directional indices 14 (Wilder), stochastic RSI, Williams, momentum, AO, CCI, PPO, dispersion and band width/%B, supported volume metrics, pivots, population moments and efficiency. Two bars either side confirm strict swings. Three-bar nonoverlap = FVG candidate only, not intent or proof of liquidity. Formulas in source are authoritative. No incremental equivalence claim; replay on refresh. No independent validation of entire library.

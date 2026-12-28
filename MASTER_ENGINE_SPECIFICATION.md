@@ -1,0 +1,7 @@
+# APEX QUANT PRO — engineering contract
+
+Arabic RTL Android-first financial intelligence, optional English. Assets: actual BTC/USD, XAU/USD spot and EUR/USD with explicit venue. Never substitute tokens or synthesize missing history. No real transactions, paid subscriptions or public deployment. No activation without independently validated evidence. No uncalibrated probabilities or promised returns. Preserve historical truth, original events and revisions. Report only measured outcomes. Secrets server-side. Exact decimal execution, UTC, deterministic ordering. Research and paper records are separate.
+
+This is a condensed implementation contract, not a claim of parity with the original 34-stage request. Its acceptance inventory is in ENGINE_ROADMAP.md. Required progression: provider → financial validation → store → continuity and eligibility → confirmed candle analytics → structure, liquidity, statistics, regime → sessions/calendar → strategy and independent evidence → entry, stops, targets, costs → risk and final veto → immutable publication → simulation and monitoring. Missing mandatory evidence means NO_TRADE, independent of numerical score. No production publication endpoint exists in v0.1.
+
+On `كمل` read this file and PROJECT_STATUS.md, inspect actual Git state, resume the next incomplete task, test, document, checkpoint and regenerate clean verified downloads. Preserve existing history, tests and valid prior releases. Never imply background work continues unattended.

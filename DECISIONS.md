@@ -1,0 +1,2 @@
+# Decisions
+Preserve Next/Drizzle starter rather than duplicate finance logic in a separate Python service. Private research only. No ML or synthetic prices. Gold quote and history deliberately distinct. No always-on worker implied. A single integrated package is authoritative; subsets require the parent source. Strictly separate virtual manual actions from recommendations. Release label FINAL in filenames follows requested naming only, not acceptance of all stages.
