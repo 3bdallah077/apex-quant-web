@@ -1,6 +1,16 @@
 {
  "schema": "apex.snapshot/1",
- "generated_at": "2026-12-28T17:21:33.788428+00:00",
+ "generated_at": "2026-12-28T17:31:38.399972+00:00",
+ "age_minutes": 0,
+ "cadence_minutes": 240,
+ "stale_after_minutes": 300,
+ "freshness_note": "age_minutes is the age at generation, always 0. A reader computes the real age from generated_at; past stale_after_minutes the view must be shown as stale, not as current.",
+ "validation_statuses": [
+  "CERTIFIED",
+  "PAPER_VALIDATED",
+  "RESEARCH_ONLY",
+  "HISTORICAL_REFERENCE"
+ ],
  "source": "Exness-MT5Trial15 via the MT5 terminal (batch pull)",
  "engine": "apex-quant-intelligence",
  "note": "Every number in this file is computed by the engine from the series named in each instrument's `series` block. An interface reads this file and computes nothing. NO_TRADE with a reason is a result, not an absence.",
@@ -1427,6 +1437,12 @@
       "last": 3666.366059249811
      }
     },
+    "ema63": {
+     "value": {
+      "warmup": 62,
+      "last": 3814.812992028739
+     }
+    },
     "ema50": {
      "value": {
       "warmup": 49,
@@ -1490,7 +1506,55 @@
    },
    "strategies": [
     {
+     "name": "tsmom63",
+     "role": "ENGINE",
+     "validation_status": "PAPER_VALIDATED",
+     "validation_note": "Two independent implementations agree on XAUUSD daily: 277 trades, +42.67R at 0.75 bps. That proves the rules are implemented the same way, not that the edge survives costs, slippage and out-of-sample decay. Walk-forward, Monte Carlo, sensitivity and the deflated Sharpe under the correct test family have not been run. Not certified.",
+     "backtest": {
+      "cost_bps": 2.5,
+      "trades": 277,
+      "gross_r": 43.579,
+      "cost_r": 3.0064,
+      "net_r": 40.5726,
+      "avg_r": 0.1465,
+      "win_rate": 0.4079,
+      "max_drawdown_r": -11.4649,
+      "split_date_utc": "2024-01-01",
+      "train": {
+       "trades": 180,
+       "avg_r": 0.0605,
+       "net_r": 10.8916
+      },
+      "test": {
+       "trades": 97,
+       "avg_r": 0.306,
+       "net_r": 29.681
+      },
+      "status": "PAPER_VALIDATED",
+      "note": "Backtest of the engine strategy on the series in this file at the declared cost. Cross-implementation difference of 2.12R on 277 trades is recorded as KL-011; this engine is the reference."
+     },
+     "params": {
+      "lookback": 63,
+      "atr_period": 14,
+      "stop_atr_multiple": 2.0,
+      "target_r": 2.0,
+      "reversal_fill": "same_close"
+     },
+     "status": "SIGNAL",
+     "reason": null,
+     "direction": "SHORT",
+     "bar_time": 1798416000,
+     "entry_rule": "next bar open",
+     "stop_distance": 148.62859,
+     "target_distance": 297.25718,
+     "momentum": -523.205
+    },
+    {
      "name": "turtle55",
+     "role": "REFERENCE",
+     "note": "kept for comparison; this is not the engine strategy",
+     "validation_status": "HISTORICAL_REFERENCE",
+     "validation_note": "Kept for comparison with the research workstream. This is not the engine strategy and no signal from it is published as actionable.",
      "params": {
       "entry_len": 55,
       "atr_len": 20
@@ -1506,6 +1570,10 @@
     },
     {
      "name": "donchian20x10_volregime",
+     "role": "REFERENCE",
+     "note": "kept for comparison; this is not the engine strategy",
+     "validation_status": "HISTORICAL_REFERENCE",
+     "validation_note": "Kept for comparison with the research workstream. This is not the engine strategy and no signal from it is published as actionable.",
      "params": {
       "entry_len": 20,
       "clv_min": 0.65,
