@@ -1,6 +1,6 @@
 {
  "schema": "apex.snapshot/1",
- "generated_at": "2026-12-28T17:31:38.399972+00:00",
+ "generated_at": "2026-12-28T18:57:26.355033+00:00",
  "age_minutes": 0,
  "cadence_minutes": 240,
  "stale_after_minutes": 300,
@@ -1509,7 +1509,7 @@
      "name": "tsmom63",
      "role": "ENGINE",
      "validation_status": "PAPER_VALIDATED",
-     "validation_note": "Two independent implementations agree on XAUUSD daily: 277 trades, +42.67R at 0.75 bps. That proves the rules are implemented the same way, not that the edge survives costs, slippage and out-of-sample decay. Walk-forward, Monte Carlo, sensitivity and the deflated Sharpe under the correct test family have not been run. Not certified.",
+     "validation_note": "Measured by this engine on XAUUSD daily at the declared 2.5 bps cost: 277 trades, +40.57R net, 0.1465R per trade. That is a backtest, not a certification: walk-forward, Monte Carlo, sensitivity and the deflated Sharpe under family A have not been run. A second implementation differs by 2.12R (KL-011). Not certified.",
      "backtest": {
       "cost_bps": 2.5,
       "trades": 277,
